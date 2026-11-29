@@ -13,3 +13,8 @@ paperurl: 'https://arxiv.org/abs/2509.23725'
 bibtexurl: '/files/bibtex/MedLA.bib'
 citation: 'Siqi Ma, Jiajie Huang, Bolin Yang, Fan Zhang, Jinlin Wu, Yue Shen, Guohui Fan, Zhu Zhang, Zelin Zang. (2026). &quot;MedLA: A Logic-Driven Multi-Agent Framework for Complex Medical Reasoning with Large Language Models.&quot; <i>AAAI Conference on Artificial Intelligence (AAAI)</i>.'
 ---
+
+<figure class="paper-result">
+  <a href="/images/paper-figures/medla-discussion.png"><img src="/images/paper-figures/medla-discussion.png" alt="Two medical agents compare answers in a role-based discussion and compare reasoning steps with MedLA logic trees." loading="lazy"></a>
+  <figcaption>In this example, two medical agents use logic trees to locate a disputed reasoning step rather than simply disagreeing about the final answer.</figcaption>
+</figure>

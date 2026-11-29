@@ -14,4 +14,7 @@ bibtexurl: '/files/bibtex/DMT-ME.bib'
 citation: 'Zelin Zang, Yuhao Wang, Jinlin Wu, Hong Liu, Yue Shen, Zhen Lei, Stan Z. Li. (2026). &quot;DMT-ME: MOE-Enhanced Explainable Deep Manifold Transformation for Complex Data Embedding and Visualization.&quot; <i>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</i>.'
 ---
 
-Using [MathJax](https://www.mathjax.org/) in the description is supported - $$E=mc^2$$ - however, the use must be mindful that the default delimiters are `$$...$$` and `\\[...\\]` which differs from the `$...$` that is typically expected.
+<figure class="paper-result">
+  <a href="/images/paper-figures/dmt-me-kmnist.png"><img src="/images/paper-figures/dmt-me-kmnist.png" alt="Handwritten characters on the DMT-ME map, with samples from six regions and examples of the strokes highlighted by the model." loading="lazy"></a>
+  <figcaption>The map at left groups handwritten characters. The middle panels show examples from the six marked regions; the right panels highlight strokes associated with selected experts.</figcaption>
+</figure>
