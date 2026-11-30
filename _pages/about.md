@@ -3,6 +3,7 @@ permalink: /
 title: ""
 excerpt: "About me"
 author_profile: true
+compact_profile: true
 redirect_from: 
   - /about/
   - /about.html
@@ -21,10 +22,6 @@ I earned my Ph.D. at Zhejiang University through joint training with Westlake Un
 {% include research-banner.html %}
 
 {% include openings-cta.html %}
-
-{% include publication-stats.html %}
-
-{% include publication-legend.html %}
 
 {% include selected-publications.html %}
 

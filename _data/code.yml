@@ -19,6 +19,8 @@
   year: 2024
   paper_link: /publication/2024-07-01-boosting-contrastive
   website: https://icml.cc/virtual/2024/poster/32932
+  website_label: Conference poster
+  website_label_zh: 会议海报
   tags:
     - ICML 2024
     - DiffAug
@@ -33,6 +35,8 @@
   year: 2025
   paper_link: /publication/2025-bib-must
   website: https://academic.oup.com/bib/article/26/4/bbaf405/8242581
+  website_label: Journal article
+  website_label_zh: 期刊原文
   tags:
     - Briefings in Bioinformatics
     - Spatial Transcriptomics
@@ -47,6 +51,8 @@
   year: 2026
   paper_link: /publication/2026-01-01-dmt-me
   website: https://doi.org/10.1109/tpami.2026.3705888
+  website_label: Journal article
+  website_label_zh: 期刊原文
   tags:
     - IEEE TPAMI
     - Deep Manifold Learning
@@ -61,6 +67,8 @@
   year: 2022
   paper_link: /publication/2022-eccv-dlme
   website: https://arxiv.org/abs/2207.03160
+  website_label: Preprint
+  website_label_zh: 预印本
   tags:
     - ECCV 2022
     - Deep Manifold Learning

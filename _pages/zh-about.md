@@ -3,6 +3,7 @@ permalink: /zh/
 title: ""
 excerpt: "关于我"
 author_profile: true
+compact_profile: true
 lang: zh
 redirect_from: 
   - /zh/about/
@@ -22,10 +23,6 @@ redirect_from:
 {% include research-banner.html %}
 
 {% include openings-cta-zh.html %}
-
-{% include publication-stats.html %}
-
-{% include publication-legend.html %}
 
 {% include selected-publications-zh.html %}
 

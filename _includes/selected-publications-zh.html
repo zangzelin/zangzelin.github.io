@@ -1,9 +1,10 @@
-<section class="selected-publications">
+<section class="selected-publications" id="selected-publications">
   <div class="section-heading">
     <h2><i class="fa fa-star" aria-hidden="true"></i> 代表论文</h2>
     <a class="section-heading__link" href="/zh/publications/">完整列表</a>
   </div>
 
+  {% include publication-stats.html mode="compact" %}
   <div class="selected-publications__group">
     <h3>AI / 流形学习</h3>
     <div class="selected-publications__list">
@@ -13,14 +14,36 @@
         <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">第一作者</span></div>
       </article>
       <article class="selected-paper">
-        <h4><a href="/publication/2022-eccv-dlme">DLME: Deep Local-flatness Manifold Embedding</a></h4>
-        <p class="selected-paper__meta"><b>Zelin Zang</b>, Siyuan Li, Di Wu, et al. · <i>ECCV</i>, 2022</p>
-        <div class="selected-paper__badges"><span class="badge">CCF-B</span><span class="badge">CAAI-A</span><span class="badge">清华 A</span><span class="badge">第一作者</span></div>
-      </article>
-      <article class="selected-paper">
         <h4><a href="/publication/2024-07-01-boosting-contrastive">DiffAug: Diffusion-based Data Augmentation</a></h4>
         <p class="selected-paper__meta"><b>Zelin Zang</b>, Hao Luo, Kai Wang, et al. · <i>ICML</i>, 2024</p>
         <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">第一作者</span></div>
+      </article>
+    </div>
+  </div>
+  <div class="selected-publications__group">
+    <h3>生命科学与医学 AI</h3>
+    <div class="selected-publications__list">
+      <article class="selected-paper">
+        <h4><a href="/publication/2026-icml-hdtree">HDTree: Generative Modeling of Cellular Hierarchies</a></h4>
+        <p class="selected-paper__meta"><b>Zelin Zang</b>, WenZhe Li, Yongjie Xu, et al. · <i>ICML</i>, 2026</p>
+        <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">第一作者</span></div>
+      </article>
+      <article class="selected-paper">
+        <h4><a href="/publication/2026-02-20-medla">MedLA: Logic-Driven Multi-Agent Medical Reasoning</a></h4>
+        <p class="selected-paper__meta">Siqi Ma, Jiajie Huang, et al., <b>Zelin Zang&dagger;</b> · <i>AAAI</i>, 2026</p>
+        <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">Oral</span><span class="badge">通讯作者</span></div>
+      </article>
+    </div>
+  </div>
+  <details class="more-selected-papers">
+    <summary>其余 8 篇代表论文</summary>
+  <div class="selected-publications__group">
+    <h3>AI / 流形学习</h3>
+    <div class="selected-publications__list">
+      <article class="selected-paper">
+        <h4><a href="/publication/2022-eccv-dlme">DLME: Deep Local-flatness Manifold Embedding</a></h4>
+        <p class="selected-paper__meta"><b>Zelin Zang</b>, Siyuan Li, Di Wu, et al. · <i>ECCV</i>, 2022</p>
+        <div class="selected-paper__badges"><span class="badge">CCF-B</span><span class="badge">CAAI-A</span><span class="badge">清华 A</span><span class="badge">第一作者</span></div>
       </article>
       <article class="selected-paper">
         <h4><a href="/publication/2024-01-01-evnet">DMTEV: An Explainable Deep Network for Dimension Reduction</a></h4>
@@ -39,24 +62,13 @@
       </article>
     </div>
   </div>
-
   <div class="selected-publications__group">
     <h3>生命科学与医学 AI</h3>
     <div class="selected-publications__list">
       <article class="selected-paper">
-        <h4><a href="/publication/2026-icml-hdtree">HDTree: Generative Modeling of Cellular Hierarchies</a></h4>
-        <p class="selected-paper__meta"><b>Zelin Zang</b>, WenZhe Li, Yongjie Xu, et al. · <i>ICML</i>, 2026</p>
-        <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">第一作者</span></div>
-      </article>
-      <article class="selected-paper">
         <h4><a href="/publication/2026-kdd-schelix">scHelix: Asymmetric Dual-Stream Integration</a></h4>
         <p class="selected-paper__meta">Xichen Yan*, <b>Zelin Zang*&dagger;</b>, et al. · <i>KDD 2026 AI4Sciences</i></p>
         <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">Oral</span><span class="badge">共同一作</span><span class="badge">通讯作者</span></div>
-      </article>
-      <article class="selected-paper">
-        <h4><a href="/publication/2026-02-20-medla">MedLA: Logic-Driven Multi-Agent Medical Reasoning</a></h4>
-        <p class="selected-paper__meta">Siqi Ma, Jiajie Huang, et al., <b>Zelin Zang&dagger;</b> · <i>AAAI</i>, 2026</p>
-        <div class="selected-paper__badges"><span class="badge">CCF-A</span><span class="badge">Oral</span><span class="badge">通讯作者</span></div>
       </article>
       <article class="selected-paper">
         <h4><a href="/publication/2026-02-01-cellscout">CellScout: Visual Analytics for Cell State Discovery</a></h4>
@@ -75,4 +87,6 @@
       </article>
     </div>
   </div>
+    {% include publication-legend.html %}
+  </details>
 </section>

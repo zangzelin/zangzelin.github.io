@@ -7,6 +7,8 @@
 main:
   - title: "Publications"
     url: /publications/
+    title_zh: "论文"
+    url_zh: /zh/publications/
 
   - title: "Talks"
     url: /talks/
@@ -19,6 +21,10 @@ main:
 
   - title: "Openings"
     url: /openings/
+    title_zh: "招生招聘"
+    url_zh: /zh/openings/
 
   - title: "CV"
     url: /cv/
+    title_zh: "简历"
+    url_zh: /zh/cv/

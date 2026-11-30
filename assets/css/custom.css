@@ -1161,3 +1161,10 @@ html[data-theme="dark"] {
 .openings-page .openings-section li {
   margin: 0.35rem 0;
 }
+
+/* Compact publication overview on the two homepages. */
+#selected-publications { scroll-margin-top: 5rem; }
+.page__content .home-pub-totals { margin: .3rem 0 1rem; font-size: .88rem; }
+.home-pub-totals span { display: inline-block; }
+.more-selected-papers { margin: 1rem 0; }
+.more-selected-papers > summary { width: fit-content; padding: .35rem 0; cursor: pointer; text-decoration: underline; text-underline-offset: .18em; }

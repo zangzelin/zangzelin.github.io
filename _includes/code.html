@@ -21,10 +21,10 @@
       </div>
       <div class="code-card__links">
         {% if project.paper_link %}
-        <a href="{{ project.paper_link }}">Paper</a>
+        <a href="{{ project.paper_link }}">Paper details</a>
         {% endif %}
         {% if project.website and project.repo %}
-        <a href="{{ project.website }}" rel="noopener noreferrer" target="_blank">Project page</a>
+        <a href="{{ project.website }}" rel="noopener noreferrer" target="_blank">{{ project.website_label | default: 'Project page' }}</a>
         {% endif %}
       </div>
     </article>

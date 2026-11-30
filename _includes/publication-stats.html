@@ -103,6 +103,9 @@
   {% endif %}
 {% endfor %}
 
+{% if include.mode == 'compact' %}
+<p class="home-pub-totals"><span>CCF-A <strong>{{ ccf_a_total }}</strong></span> · <span>CAAI-A <strong>{{ caai_a_total }}</strong></span> · <span>{% if page.lang == 'zh' %}SCI 一区{% else %}SCI Q1{% endif %} <strong>{{ sci_q1_total }}</strong></span>{% if site.data.scholar.citation_count %} · <span>Google Scholar {% if page.lang == 'zh' %}引用{% else %}citations{% endif %} <strong>{{ site.data.scholar.citation_count }}+</strong></span>{% endif %}</p>
+{% else %}
 <div class="stats-cards">
   <div class="stats-card">
     <span class="stats-card__icon"><i class="fa fa-trophy" aria-hidden="true"></i></span>
@@ -180,3 +183,4 @@
     Author roles may overlap when one paper is both co-first and corr. author.
   {% endif %}
 </p>
+{% endif %}
