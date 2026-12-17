@@ -1,7 +1,7 @@
 - date: "Dec 2026"
   text: 'Two papers ([IteraFigure: Editable Structured Scientific Diagram Generation with Atomic Local Editing](https://openreview.net/forum?id=D12cdNLNBB) & [Scientific Search Depends on Its Substrate: Constructing and Auditing Exploration Representations](https://openreview.net/forum?id=4lGsi8skOq)) accepted by **International Conference on Learning Representations (ICLR) 2027** (<span class="badge">CCF-A</span>, **Premier AI Conference**).'
 - date: "Dec 2026"
-  text: 'Three papers (ECBind, HOI-World & Delayed Residual Reuse) accepted to **AAAI Conference on Artificial Intelligence (AAAI) 2027** (<span class="badge">CCF-A</span>, **Premier AI Conference**).'
+  text: 'Three papers ([ECBind](/publication/2027-aaai-ecbind), [HOI-World](/publication/2027-aaai-hoi-world) & [Delayed Residual Reuse](/publication/2027-aaai-delayed-residual)) accepted to **AAAI Conference on Artificial Intelligence (AAAI) 2027** (<span class="badge">CCF-A</span>, **Premier AI Conference**).'
 - date: "Oct 2026"
   text: 'Our paper "CellDecipher: Visual Analytics for Supporting Human–LLM Collaboration in Cell Type Annotation" has been conditionally accepted to the **IEEE PacificVis 2027 TVCG Journal Track** (<span class="badge">CCF-A</span>, <span class="badge">SCI Q1</span>).'
 - date: "Oct 2026"
