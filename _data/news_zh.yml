@@ -1,4 +1,6 @@
 - date: "Dec 2026"
+  text: '两篇论文 ([IteraFigure: Editable Structured Scientific Diagram Generation with Atomic Local Editing](https://openreview.net/forum?id=D12cdNLNBB) & [Scientific Search Depends on Its Substrate: Constructing and Auditing Exploration Representations](https://openreview.net/forum?id=4lGsi8skOq)) 被 **International Conference on Learning Representations (ICLR) 2027** 接收 (<span class="badge">CCF-A</span>, **顶级 AI 会议**)。'
+- date: "Dec 2026"
   text: '三篇论文 (ECBind, HOI-World & Delayed Residual Reuse) 被 **AAAI Conference on Artificial Intelligence (AAAI) 2027** 接收 (<span class="badge">CCF-A</span>, **顶级 AI 会议**)。'
 - date: "Oct 2026"
   text: '我们的论文 "CellDecipher: Visual Analytics for Supporting Human–LLM Collaboration in Cell Type Annotation" 获 **IEEE PacificVis 2027 TVCG Journal Track** 条件录用 (<span class="badge">CCF-A</span>, <span class="badge">SCI Q1</span>)。'
